@@ -23,6 +23,7 @@ public class Aiming : MonoBehaviour
         {
             if (Input.GetMouseButton(1))
             {
+                Debug.Log("A");
                 showAimCenter.SetActive(true);
                 AimCamera.SetActive(true);
                 animator.SetBool("isAiming", true);
