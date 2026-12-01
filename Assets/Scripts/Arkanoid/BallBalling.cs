@@ -17,7 +17,6 @@ public class BallBalling : MonoBehaviour
 
     void Update()
     {
-        Debug.Log(rbBall.velocity);
         if (agm.gameOver)
         {
             return;
@@ -48,7 +47,6 @@ public class BallBalling : MonoBehaviour
 
         if (collider.CompareTag("ArkanoidPaddle"))
         {
-            Debug.Log("Noice");
             BallTouch = true;
         }
     }

@@ -5,15 +5,16 @@ using UnityEngine;
 public class BrickScript : MonoBehaviour
 {
 
-    public int points, hitsToBreak;               //Выдаваемое кол-во чоков при контакте с объектом и Количество ударов для ломания объекта
-    public bool isBrickBroken;       
+    public int points, hitsToBreak;               //Выдаваемое кол-во очков при контакте с объектом и Количество ударов для ломания объекта
+    public bool isBrickBroken;
 
-   /* private void Awake()
+    AudioManager am;
+
+    void Awake()
     {
-        audioManager = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManagerForArkanoid>();
-    }*/
-    //Добавить для объектов, на которые нужно 2 удара, сметинь материал при попадании public 
-    // Start is called before the first frame update
+        am = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+    }
+
     void Start()
     {
 
@@ -25,11 +26,12 @@ public class BrickScript : MonoBehaviour
         if (isBrickBroken == true) //Если в объект попали, и переменная hitsToBreak стала равна 0, то проигрывается анимация исчезновения объекта
         {
             this.gameObject.SetActive(false);
+            am.PlaySFX(am.arkanoidBrickBreaking);
         }
     }
     public void BreakBrick()
     {
         hitsToBreak--; //Когда мяч попадает по объекту, у hitsToBreak значение уменьшается на 1
-      //  audioManager.PlaySFX(audioManager.hitBrickOriginal);
+        am.PlaySFX(am.arkanoidBrickBreaking);
     }
 }

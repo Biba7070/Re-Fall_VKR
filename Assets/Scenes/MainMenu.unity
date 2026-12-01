@@ -9438,6 +9438,7 @@ MonoBehaviour:
   SFXSource: {fileID: 547184793}
   background: {fileID: 8300000, guid: e0152571e74ac634f94923c5b7253caa, type: 3}
   button: {fileID: 8300000, guid: 8c91cd4658834384f9a0b8d371a4a06a, type: 3}
+  arkanoidBrickBreaking: {fileID: 0}
 --- !u!4 &1732495489
 Transform:
   m_ObjectHideFlags: 0

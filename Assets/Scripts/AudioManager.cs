@@ -5,7 +5,7 @@ using UnityEngine;
 public class AudioManager : MonoBehaviour
 {
     [SerializeField] AudioSource musicSource, SFXSource;
-    public AudioClip background, button;
+    public AudioClip background, button, arkanoidBrickBreaking;
 
     // Start is called before the first frame update
     void Start()
