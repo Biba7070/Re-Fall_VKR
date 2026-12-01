@@ -7,13 +7,11 @@ public class ArkanoidControl : MonoBehaviour
     public float panelSpeed, mouseSensitivity, leftX, rightX;
     public Animator paddleAnim;
     public ArkanoidGameManager agm;
-    // public Rigidbody rbArk;
 
 
     // Start is called before the first frame update
     void Start()
     {
-        //rbArk = GetComponent<Rigidbody>();
         paddleAnim = GetComponent<Animator>();
     }
 

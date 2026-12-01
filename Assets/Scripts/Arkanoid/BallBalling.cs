@@ -10,9 +10,11 @@ public class BallBalling : MonoBehaviour
     public Transform paddle;
     public static bool BallTouch = false;
     public ArkanoidGameManager agm;
+    AudioManager am;
     void Start()
     {
         rbBall = GetComponent<Rigidbody>();
+        am = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
     }
 
     void Update()
@@ -45,9 +47,11 @@ public class BallBalling : MonoBehaviour
             agm.UpdateLives(-1);
         }
 
-        if (collider.CompareTag("ArkanoidPaddle"))
+        if (collider.CompareTag("ArkanoidPaddle") && isBalling == true)
         {
             BallTouch = true;
+            am.PlaySFX(am.arkanoidSpring);
+
         }
     }
 
@@ -56,6 +60,7 @@ public class BallBalling : MonoBehaviour
         if (collision.transform.CompareTag("ArkanoidBrick"))
         {
             BrickScript brickScript = collision.gameObject.GetComponent<BrickScript>();
+            am.PlaySFX(am.arkanoidBrickBreaking);
             if (brickScript.hitsToBreak > 1)
             {
                 brickScript.BreakBrick();
