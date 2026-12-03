@@ -5527,6 +5527,8 @@ MonoBehaviour:
   SFXSource: {fileID: 1838823986}
   background: {fileID: 8300000, guid: d7f542649ddc42349b8cb9b91686cae7, type: 3}
   button: {fileID: 8300000, guid: 8c91cd4658834384f9a0b8d371a4a06a, type: 3}
+  arkanoidBrickBreaking: {fileID: 0}
+  arkanoidSpring: {fileID: 0}
 --- !u!4 &276030998
 Transform:
   m_ObjectHideFlags: 0
@@ -26326,7 +26328,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1386444535}
-  m_LocalRotation: {x: -0.00067769445, y: -0.786954, z: -0.00086434965, w: 0.6170107}
+  m_LocalRotation: {x: -0.00067769457, y: -0.786954, z: -0.00086434965, w: 0.6170108}
   m_LocalPosition: {x: -48.994427, y: -93.944565, z: 403.7098}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -28453,7 +28455,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1541905212}
-  m_LocalRotation: {x: -0.00067769527, y: -0.78695405, z: -0.0008643529, w: 0.6170107}
+  m_LocalRotation: {x: -0.00067769643, y: -0.7869539, z: -0.0008643544, w: 0.6170107}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -29174,7 +29176,7 @@ PrefabInstance:
     - target: {fileID: -7601226680800833775, guid: 65de360955bd404428511b9a2beedf7b, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 2588cc481f8f7344994cf81cd144954b, type: 2}
+      objectReference: {fileID: 2100000, guid: 7168cda9302e6434f8247ed02eac8ffd, type: 2}
     - target: {fileID: -4587302668392987624, guid: 65de360955bd404428511b9a2beedf7b, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
@@ -35374,7 +35376,7 @@ PrefabInstance:
     - target: {fileID: -7601226680800833775, guid: 65de360955bd404428511b9a2beedf7b, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 2588cc481f8f7344994cf81cd144954b, type: 2}
+      objectReference: {fileID: 2100000, guid: 7168cda9302e6434f8247ed02eac8ffd, type: 2}
     - target: {fileID: -4587302668392987624, guid: 65de360955bd404428511b9a2beedf7b, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 

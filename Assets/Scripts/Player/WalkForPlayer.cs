@@ -140,6 +140,7 @@ public class WalkForPlayer : MonoBehaviour
                 animator.SetBool("isJumping", true);
                 Invoke(nameof(ResetJump), jumpCooldown);
             }
+
             else if (Input.GetKey(KeyCode.Space))
             {
                 if (Input.GetKeyDown(KeyCode.Space) && !grounded && canGroundPound && !isGroundPounding && isCurio && rb.velocity.y < 99)
