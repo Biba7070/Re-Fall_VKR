@@ -41,7 +41,7 @@ public class OptionsMenu : MonoBehaviour
         resolutionDropdown.value = currentResolutionIndex;
         resolutionDropdown.RefreshShownValue();
 
-        if (PlayerPrefs.HasKey("MusicVolume"))
+        if (PlayerPrefs.HasKey("MusicVolume") || PlayerPrefs.HasKey("SFXVolume"))
         {
             LoadVolume();
         }
@@ -86,7 +86,7 @@ public class OptionsMenu : MonoBehaviour
 
     public void SetSFXVolume()
     {
-        float volume = musicSlider.value;
+        float volume = SFXSlider.value;
         musicAndSFXMixer.SetFloat("SFX", Mathf.Log10(volume) * 20);
         PlayerPrefs.SetFloat("SFXVolume", volume);
     }

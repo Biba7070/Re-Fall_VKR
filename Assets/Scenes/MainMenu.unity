@@ -6742,7 +6742,7 @@ PrefabInstance:
     - target: {fileID: -7601226680800833775, guid: 65de360955bd404428511b9a2beedf7b, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 2588cc481f8f7344994cf81cd144954b, type: 2}
+      objectReference: {fileID: 2100000, guid: 7168cda9302e6434f8247ed02eac8ffd, type: 2}
     - target: {fileID: -4587302668392987624, guid: 65de360955bd404428511b9a2beedf7b, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
@@ -9439,6 +9439,10 @@ MonoBehaviour:
   background: {fileID: 8300000, guid: e0152571e74ac634f94923c5b7253caa, type: 3}
   button: {fileID: 8300000, guid: 8c91cd4658834384f9a0b8d371a4a06a, type: 3}
   arkanoidBrickBreaking: {fileID: 0}
+  arkanoidSpring: {fileID: 0}
+  onGrass: {fileID: 0}
+  onWood: {fileID: 0}
+  onRocks: {fileID: 0}
 --- !u!4 &1732495489
 Transform:
   m_ObjectHideFlags: 0

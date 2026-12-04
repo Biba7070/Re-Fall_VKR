@@ -8,7 +8,6 @@ public class ArkanoidControl : MonoBehaviour
     public Animator paddleAnim;
     public ArkanoidGameManager agm;
 
-
     // Start is called before the first frame update
     void Start()
     {
@@ -22,6 +21,9 @@ public class ArkanoidControl : MonoBehaviour
         {
             return;
         }
+
+        if (ArkanoidPause.paused == false)
+        {
             //--------------------”правление с клавы--------------------//
             float horInp = Input.GetAxis("Horizontal");
             Vector3 movePan = new Vector3(horInp, 0, 0);
@@ -34,14 +36,20 @@ public class ArkanoidControl : MonoBehaviour
 
             Vector3 pos = transform.position;
             transform.position = new Vector3(pos.x, 0, 0);
-        //---------------------------------------------------------//
-        if (transform.position.x < leftX)
-        {
-            transform.position = new Vector3(leftX, transform.position.y, transform.position.z);
+            //---------------------------------------------------------//
+
+            if (transform.position.x < leftX)
+            {
+                transform.position = new Vector3(leftX, transform.position.y, transform.position.z);
+            }
+            else if ((transform.position.x > rightX))
+            {
+                transform.position = new Vector3(rightX, transform.position.y, transform.position.z);
+            }
         }
-        else if((transform.position.x > rightX))
+        else if (ArkanoidPause.paused == true)
         {
-            transform.position = new Vector3(rightX, transform.position.y, transform.position.z);
+
         }
 
     }

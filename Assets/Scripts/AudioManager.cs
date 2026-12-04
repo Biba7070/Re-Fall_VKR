@@ -5,9 +5,10 @@ using UnityEngine;
 public class AudioManager : MonoBehaviour
 {
     [SerializeField] AudioSource musicSource, SFXSource;
-    public AudioClip background, button, arkanoidBrickBreaking, arkanoidSpring;
+    public AudioClip background, button, jumpPlatform, arkanoidBrickBreaking, arkanoidSpring;
+    [Header("Sound on different surfaces")]
+    public AudioClip onGrass, onWood, onRocks;
 
-    // Start is called before the first frame update
     void Start()
     {
         musicSource.clip = background;
@@ -18,10 +19,5 @@ public class AudioManager : MonoBehaviour
     public void PlaySFX(AudioClip clip)
     {
         SFXSource.PlayOneShot(clip);
-    }
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 }

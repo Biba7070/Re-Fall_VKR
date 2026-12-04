@@ -12,8 +12,8 @@ public class ArkanoidUI : MonoBehaviour
 
     [Header("-------------------------")]
     public GameObject MainCam, girlMenuCam, boyMenuCam;
-
-
+    public bool canPause;
+ 
 
     void Start()
     {
@@ -80,6 +80,7 @@ public class ArkanoidUI : MonoBehaviour
         ballBalling.enabled = true;
         arkanoidControl.enabled = true;
         topScreen.SetActive(true);
+        canPause = true;
     }
 
     public void QuitToHub()

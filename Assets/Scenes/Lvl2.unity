@@ -508,13 +508,25 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -7325346653114575390, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: -7308213284921252466, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -7308213284921252466, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: -7100973225522708129, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -7100973225522708129, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: -6792889981931915972, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
@@ -524,9 +536,17 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -6638382919436510182, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: -6565511838479356500, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -6565511838479356500, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     - target: {fileID: -6398333575051653212, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -536,17 +556,33 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -5398889914179909290, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: -5043784451748033163, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -5043784451748033163, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     - target: {fileID: -4851770100157099968, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -4851770100157099968, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: -4344899237426878700, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -4344899237426878700, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: -4058879426038799192, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
@@ -556,29 +592,57 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -3194841636407034456, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: -1690102145688852833, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -1690102145688852833, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     - target: {fileID: -368110030636331751, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -368110030636331751, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: -251241869400619796, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -251241869400619796, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 28382122182069585, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 28382122182069585, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: 47093337021275650, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 47093337021275650, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: 69942560196644347, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 69942560196644347, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     - target: {fileID: 152955310288243915, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
@@ -588,9 +652,17 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 327391695916083026, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: 568812434329897292, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 568812434329897292, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 585220623989814957, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
@@ -599,6 +671,10 @@ PrefabInstance:
     - target: {fileID: 781679719685557685, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 781679719685557685, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Name
@@ -612,6 +688,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 1558525132243500111, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: 1998131547146259539, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -620,13 +700,25 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 2137926850966054845, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: 2505271470697925691, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 2505271470697925691, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: 2532525142836321865, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2532525142836321865, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     - target: {fileID: 3566207899841815972, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
@@ -636,6 +728,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 3684991429827676534, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: 4103881766339141800, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -644,33 +740,65 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 4174307374427115824, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: 4406072908233387757, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406072908233387757, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 4563423875144459721, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 4563423875144459721, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: 4808003802559169127, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4808003802559169127, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     - target: {fileID: 5446169893169118426, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 5446169893169118426, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     - target: {fileID: 5844683770319249344, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5844683770319249344, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 6320301419972642092, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 6320301419972642092, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: 6362277084851265782, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6362277084851265782, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 7152111983555740953, guid: 70b470b95d3db924597d0f219d555a7e, type: 3}
       propertyPath: m_Layer
@@ -1699,7 +1827,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &558369099 stripped
 GameObject:
@@ -1790,6 +1918,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f2b8c096b6b2bc64baebe1b068c2cc57, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f2b8c096b6b2bc64baebe1b068c2cc57, type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f2b8c096b6b2bc64baebe1b068c2cc57, type: 3}
@@ -2960,6 +3092,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f2b8c096b6b2bc64baebe1b068c2cc57, type: 3}
+      propertyPath: m_TagString
+      value: Grass
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f2b8c096b6b2bc64baebe1b068c2cc57, type: 3}
 --- !u!1 &962249856
@@ -3460,7 +3596,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1056278250}
-  m_LocalRotation: {x: 0.01371926, y: 0.056163464, z: -0.0007718124, w: 0.9983271}
+  m_LocalRotation: {x: 0.01371926, y: 0.05616343, z: -0.00077181193, w: 0.9983271}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -3578,103 +3714,6 @@ Transform:
   m_Father: {fileID: 1292458133}
   m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: -90.963, z: 0}
---- !u!1 &1164336207
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1164336208}
-  - component: {fileID: 1164336211}
-  - component: {fileID: 1164336210}
-  - component: {fileID: 1164336209}
-  m_Layer: 0
-  m_Name: Cube
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &1164336208
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1164336207}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.3681, y: 31.3736, z: -33.33}
-  m_LocalScale: {x: 209.24307, y: 50.48789, z: 13.94}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1828396141}
-  m_RootOrder: 0
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &1164336209
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1164336207}
-  m_Material: {fileID: 0}
-  m_IsTrigger: 1
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &1164336210
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1164336207}
-  m_Enabled: 0
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1164336211
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1164336207}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1203162792
 GameObject:
   m_ObjectHideFlags: 0
@@ -3813,7 +3852,7 @@ Transform:
   - {fileID: 1769066120}
   - {fileID: 1409670964}
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1321422237
 GameObject:
@@ -4843,38 +4882,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1777971681}
   m_Mesh: {fileID: -3214521003866156968, guid: 65de360955bd404428511b9a2beedf7b, type: 3}
---- !u!1 &1828396140
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1828396141}
-  m_Layer: 0
-  m_Name: TriggersToChangeCamera
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1828396141
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1828396140}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 122.7191, y: -12.767671, z: 10.159172}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1164336208}
-  m_Father: {fileID: 0}
-  m_RootOrder: 4
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1845435337
 GameObject:
   m_ObjectHideFlags: 0
@@ -4906,7 +4913,7 @@ Transform:
   - {fileID: 524613281}
   - {fileID: 1421856457}
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1858761042
 GameObject:
@@ -5172,7 +5179,7 @@ Transform:
   - {fileID: 1354026693}
   - {fileID: 673799014}
   m_Father: {fileID: 0}
-  m_RootOrder: 6
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1903975271 stripped
 GameObject:

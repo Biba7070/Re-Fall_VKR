@@ -11,6 +11,9 @@ TagManager:
   - Enemy
   - Audio
   - ArkanoidPaddle
+  - Grass
+  - Wood
+  - Rocks
   layers:
   - Default
   - TransparentFX

@@ -10,7 +10,9 @@ public class WalkForPlayer : MonoBehaviour
     public Animator animator;
     //_______Для уникальных функций персонажей_______\\ 
     [Header("Which character")]
-    public bool isRes, isCurio, isSkep;
+    public bool isRes;
+    public bool isCurio;
+    public bool isSkep;
     public static bool isResActive, isCurioActive, isSkepActive;
     //___________________________________________________________________________________________________\\ 
 
@@ -52,10 +54,8 @@ public class WalkForPlayer : MonoBehaviour
     private RaycastHit slopeHit;
     private bool exitingSlope;
 
-    [Header("_______For Res_______")]
-
-
     [Header("_______For Curio_______")]
+
     [Header("Ground Pound")]
     public float groundPoundForce = 30f;
     public float groundPoundCooldown = 0.3f;

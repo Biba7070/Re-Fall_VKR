@@ -12,6 +12,8 @@ public class ArkanoidGameManager : MonoBehaviour
 
     public bool isLevelComplete; // ƒл€ активации анимации победы модели персонажа
 
+    public ArkanoidUI arUI;
+
     void Start()
     {
         livesText.text = "" + lives;
@@ -59,5 +61,6 @@ public class ArkanoidGameManager : MonoBehaviour
     {
         gameOverScreen.SetActive(true);
         gameOver = true;
+        arUI.canPause = false;
     }
 }
