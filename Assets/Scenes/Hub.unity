@@ -1788,7 +1788,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 88f05060c8c2c9e45ac423e184bc69c3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sceneName: Lvl3
+  sceneName: Lvl1
 --- !u!65 &120987640
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2634,7 +2634,7 @@ GameObject:
   m_Component:
   - component: {fileID: 168325527}
   m_Layer: 0
-  m_Name: Lvl1
+  m_Name: Lvl3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3994,7 +3994,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0214c1f43dd763449b5bb568c7a9fbd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LvlText: {fileID: 1670119179}
+  LvlText: {fileID: 1412215278}
 --- !u!65 &216767346
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5813,6 +5813,7 @@ MonoBehaviour:
   SFXSource: {fileID: 1838823986}
   background: {fileID: 8300000, guid: d7f542649ddc42349b8cb9b91686cae7, type: 3}
   button: {fileID: 8300000, guid: 8c91cd4658834384f9a0b8d371a4a06a, type: 3}
+  jumpPlatform: {fileID: 0}
   arkanoidBrickBreaking: {fileID: 0}
   arkanoidSpring: {fileID: 0}
   onGrass: {fileID: 8300000, guid: be8f026597027b148bc5b57e6c6e43aa, type: 3}
@@ -26981,7 +26982,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0214c1f43dd763449b5bb568c7a9fbd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LvlText: {fileID: 1412215278}
+  LvlText: {fileID: 1670119179}
 --- !u!65 &1358399511
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -31513,7 +31514,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 88f05060c8c2c9e45ac423e184bc69c3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sceneName: Lvl1
+  sceneName: Lvl3
 --- !u!65 &1634067994
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -38025,7 +38026,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2003203408}
   m_Layer: 0
-  m_Name: Lvl3
+  m_Name: Lvl1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
