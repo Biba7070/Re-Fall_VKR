@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class WalkForPlayer : MonoBehaviour
 {
+    AudioManager am;
 
     private float movementSpeed;
     public float walkSpeed, runningSpeed;
@@ -91,6 +92,8 @@ public class WalkForPlayer : MonoBehaviour
         rb = GetComponent<Rigidbody>();
         animator = GetComponent<Animator>();
         rb.freezeRotation = true;
+
+        am = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
     }
 
     private void Update()
@@ -388,6 +391,7 @@ public class WalkForPlayer : MonoBehaviour
         rb.drag = 0f;
         rb.velocity = new Vector3(rb.velocity.x, 0f, rb.velocity.z);
         rb.AddForce(transform.up * jumpForce, ForceMode.Impulse);
+        am.PlaySFX(am.jumpPlatform);
     }
     //______________________________________________________________________//
 

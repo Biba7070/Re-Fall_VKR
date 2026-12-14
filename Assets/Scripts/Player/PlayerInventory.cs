@@ -8,7 +8,7 @@ public class PlayerInventory : MonoBehaviour
 
     public int capNumber { get; private set; } //Только этот скрипт может устанавливать и менять значение
     public int livesNumber { get; private set; }
-
+    public static int howManyLives;
     public static bool showTopUI;
 
     public UnityEvent<PlayerInventory> OnCapCollected;
@@ -17,6 +17,11 @@ public class PlayerInventory : MonoBehaviour
     public void Start()
     {
         livesNumber = 3;
+        howManyLives = livesNumber;
+    }
+    void Update()
+    {
+        Debug.Log(howManyLives);
     }
 
     public void capCollected()

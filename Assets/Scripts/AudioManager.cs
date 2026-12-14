@@ -5,7 +5,7 @@ using UnityEngine;
 public class AudioManager : MonoBehaviour
 {
     [SerializeField] AudioSource musicSource, SFXSource;
-    public AudioClip background, button, jumpPlatform, arkanoidBrickBreaking, arkanoidSpring;
+    public AudioClip background, button, jumpPlatform, arkanoidBrickBreaking, arkanoidSpring, buttonPressedInLevel;
     [Header("Sound on different surfaces")]
     public AudioClip onGrass, onWood, onRocks;
 

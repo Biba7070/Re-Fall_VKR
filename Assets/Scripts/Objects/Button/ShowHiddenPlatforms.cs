@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class ShowHiddenPlatforms : MonoBehaviour
 {
+    AudioManager am;
     public GameObject ButtonToPress, Platforms;
     bool isInTrigger;
 
@@ -11,6 +12,8 @@ public class ShowHiddenPlatforms : MonoBehaviour
     {
         ButtonToPress.SetActive(false);
         Platforms.SetActive(false);
+
+        am = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
     }
 
     void Update()
@@ -19,6 +22,7 @@ public class ShowHiddenPlatforms : MonoBehaviour
         {
             Platforms.SetActive(true);
             ButtonToPress.SetActive(false);
+            am.PlaySFX(am.buttonPressedInLevel);
         }
     }
 
