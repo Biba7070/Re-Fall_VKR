@@ -22,4 +22,9 @@ public class ActivateGrounpoundCollider : MonoBehaviour
             CurioGroundPoundBottom.enabled = false;
         }
     }
+
+    void OnTriggerEnter(Collider collider)
+    {
+
+    }
 }
