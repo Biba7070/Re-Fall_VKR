@@ -10,6 +10,8 @@ public class ArkanoidGameManager : MonoBehaviour
     public bool gameOver;
     public GameObject gameOverScreen;
 
+    public GameObject ball;
+
     public bool isLevelComplete; // ƒл€ активации анимации победы модели персонажа
 
     public ArkanoidUI arUI;
@@ -62,5 +64,6 @@ public class ArkanoidGameManager : MonoBehaviour
         gameOverScreen.SetActive(true);
         gameOver = true;
         arUI.canPause = false;
+        ball.SetActive(false);
     }
 }

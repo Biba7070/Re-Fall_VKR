@@ -5,6 +5,7 @@ using UnityEngine;
 public class ActivateGrounpoundCollider : MonoBehaviour
 {
     public Collider CurioGroundPoundBottom;
+    public static bool isGPColliderActive;
 
     void Start()
     {
@@ -16,15 +17,12 @@ public class ActivateGrounpoundCollider : MonoBehaviour
         if (WalkForPlayer.GroundPoundActivated == true)
         {
             CurioGroundPoundBottom.enabled = true;
+            isGPColliderActive = true;
         }
         else
         {
             CurioGroundPoundBottom.enabled = false;
+            isGPColliderActive = false;
         }
-    }
-
-    void OnTriggerEnter(Collider collider)
-    {
-
     }
 }

@@ -26,4 +26,9 @@ public class BrickScript : MonoBehaviour
     {
         hitsToBreak--; //Когда мяч попадает по объекту, у hitsToBreak значение уменьшается на 1
     }
+
+    public void HideBrick()
+    {
+        this.gameObject.SetActive(false);
+    }
 }

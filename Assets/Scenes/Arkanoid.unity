@@ -1017,6 +1017,10 @@ PrefabInstance:
       value: ArkanoidBrick
       objectReference: {fileID: 0}
     - target: {fileID: -1861604965400755317, guid: fc89514adf078574a8bab3c4140dd6ec, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -1861604965400755317, guid: fc89514adf078574a8bab3c4140dd6ec, type: 3}
       propertyPath: m_TagString
       value: ArkanoidBrick
       objectReference: {fileID: 0}
@@ -5057,6 +5061,7 @@ MonoBehaviour:
   finalScoreText: {fileID: 979156004}
   gameOver: 0
   gameOverScreen: {fileID: 1570102821}
+  ball: {fileID: 587420496}
   isLevelComplete: 0
   arUI: {fileID: 1614376138}
 --- !u!4 &685044769
@@ -5395,6 +5400,7 @@ MonoBehaviour:
   jumpPlatform: {fileID: 0}
   arkanoidBrickBreaking: {fileID: 8300000, guid: 9d815ee9c03291b4b997b5bd02545f56, type: 3}
   arkanoidSpring: {fileID: 8300000, guid: 5baeb2b2bb457b048a97bc918c89f93d, type: 3}
+  buttonPressedInLevel: {fileID: 0}
   onGrass: {fileID: 0}
   onWood: {fileID: 0}
   onRocks: {fileID: 0}
