@@ -24,8 +24,7 @@ public class Grappling : MonoBehaviour
         wfp = GetComponent<WalkForPlayer>();
     }
 
-    // Update is called once per frame
-    void FixedUpdate()
+    private void Update()
     {
         if (Input.GetMouseButtonDown(0) && Aiming.isAimingActive == true)
         {
@@ -35,6 +34,11 @@ public class Grappling : MonoBehaviour
         {
             grapplingCooldownTimer -= Time.deltaTime;
         }
+    }
+    // Update is called once per frame
+    void FixedUpdate()
+    {
+
     }
 
     void LateUpdate()

@@ -4375,6 +4375,7 @@ GameObject:
   - component: {fileID: 808399638}
   - component: {fileID: 808399637}
   - component: {fileID: 808399641}
+  - component: {fileID: 808399642}
   m_Layer: 5
   m_Name: UI
   m_TagString: Untagged
@@ -4480,6 +4481,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   OptionsMenuCanvas: {fileID: 1772617321}
   QuitMenuCanvas: {fileID: 1092125772}
+  playerInvent: {fileID: 808399642}
+--- !u!114 &808399642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 808399636}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2b91c18cb31baf419a7a7ecb624fa12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnCapCollected:
+    m_PersistentCalls:
+      m_Calls: []
+  OnLiveCollected:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &809870331 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5754060345647867467, guid: 697fb527e27cfa54e84621c83d79d420, type: 3}
@@ -9438,8 +9458,10 @@ MonoBehaviour:
   SFXSource: {fileID: 547184793}
   background: {fileID: 8300000, guid: e0152571e74ac634f94923c5b7253caa, type: 3}
   button: {fileID: 8300000, guid: 8c91cd4658834384f9a0b8d371a4a06a, type: 3}
+  jumpPlatform: {fileID: 0}
   arkanoidBrickBreaking: {fileID: 0}
   arkanoidSpring: {fileID: 0}
+  buttonPressedInLevel: {fileID: 0}
   onGrass: {fileID: 0}
   onWood: {fileID: 0}
   onRocks: {fileID: 0}

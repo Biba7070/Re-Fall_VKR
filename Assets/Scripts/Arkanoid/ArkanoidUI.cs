@@ -82,9 +82,4 @@ public class ArkanoidUI : MonoBehaviour
         topScreen.SetActive(true);
         canPause = true;
     }
-
-    public void QuitToHub()
-    {
-        SceneManager.LoadScene("Hub");
-    }
 }

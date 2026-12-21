@@ -7,10 +7,11 @@ public class MainMenu : MonoBehaviour
 {
     public GameObject OptionsMenuCanvas, QuitMenuCanvas;
     AudioManager am;
-
+    [SerializeField] PlayerInventory playerInvent;
     void Awake()
     {
         am = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+        playerInvent = GetComponent<PlayerInventory>();
     }
 
     public void Start()
@@ -41,6 +42,7 @@ public class MainMenu : MonoBehaviour
 
     public void ChangeScene(string sceneName)
     {
+        playerInvent.NewGame();
         SceneManager.LoadScene(sceneName);
     }
 

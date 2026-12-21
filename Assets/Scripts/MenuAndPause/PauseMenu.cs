@@ -7,8 +7,8 @@ using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
-    public GameObject pauseMenu, optionsMenu, quitToMainMenu, quitGameMenu;
-
+    public GameObject pauseMenu, optionsMenu, quitToMainMenu, quitGameMenu, levels;
+    AudioManager am;
     [SerializeField] private Image UIscreenshot;
 
     void Start()
@@ -17,12 +17,14 @@ public class PauseMenu : MonoBehaviour
         optionsMenu.SetActive(false);
         quitToMainMenu.SetActive(false);
         quitGameMenu.SetActive(false);
+        am = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
     }
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) && !pauseMenu.activeInHierarchy)
+        if (Input.GetKeyDown(KeyCode.Escape) && !pauseMenu.activeInHierarchy && Cutscene.cutsceneIsPlaying == false)
         {
+            am.PauseMusic();
             StartCoroutine(TakeScreenshot());
             StartCoroutine(ShowPauseUI());
             Cursor.lockState = CursorLockMode.None;
@@ -31,11 +33,13 @@ public class PauseMenu : MonoBehaviour
         else if (Input.GetKeyDown(KeyCode.Escape) && pauseMenu.activeInHierarchy)
         {
             BackToGame();
+            am.PlayMusic();
         }
     }
 
     public void BackToGame()
     {
+        am.PlayMusic();
         pauseMenu.SetActive(false);
         quitGameMenu.SetActive(false);
         quitToMainMenu.SetActive(false);
@@ -49,6 +53,7 @@ public class PauseMenu : MonoBehaviour
         quitGameMenu.SetActive(false);
         quitToMainMenu.SetActive(false);
         optionsMenu.SetActive(false);
+        levels.SetActive(false);
     }
 
     public void OpenOptionsMenu()
@@ -68,12 +73,18 @@ public class PauseMenu : MonoBehaviour
 
     public void QuitToMainMenu()
     {
+        Time.timeScale = 1;
         SceneManager.LoadScene(0);
     }
 
     public void CloseGame() 
     {
         Application.Quit();
+    }
+
+    public void PlayButtonSFX()
+    {
+        am.PlaySFX(am.button);
     }
 
     private IEnumerator TakeScreenshot()

@@ -15,6 +15,7 @@ public class ArkanoidPause : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        Time.timeScale = 1;
         arUI = GetComponent<ArkanoidUI>();
         pauseMenu.SetActive(false);
     }

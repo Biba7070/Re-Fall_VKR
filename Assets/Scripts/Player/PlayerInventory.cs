@@ -17,11 +17,12 @@ public class PlayerInventory : MonoBehaviour
     public void Start()
     {
         livesNumber = 3;
+        capNumber = 0;
         howManyLives = livesNumber;
     }
     void Update()
     {
-        Debug.Log(howManyLives);
+       // Debug.Log(howManyLives);
     }
 
     public void capCollected()
@@ -36,5 +37,11 @@ public class PlayerInventory : MonoBehaviour
         livesNumber++;
         OnLiveCollected.Invoke(this);
         showTopUI = true;
+    }
+
+    public void NewGame()
+    {
+        capNumber = 10;
+        livesNumber = 3;
     }
 }

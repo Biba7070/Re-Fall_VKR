@@ -10,6 +10,8 @@ public class TeleportToHubInTheCertainPlace : MonoBehaviour
 
     public void Teleport()
     {
+        Time.timeScale = 1;
+        ArkanoidPause.paused = false;
         SceneManager.sceneLoaded += OnSceneLoaded;
         SceneManager.LoadScene(sceneName);
     }
