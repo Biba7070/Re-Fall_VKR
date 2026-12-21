@@ -41,7 +41,7 @@ public class PlayerInventory : MonoBehaviour
 
     public void NewGame()
     {
-        capNumber = 10;
+        capNumber = 0;
         livesNumber = 3;
     }
 }

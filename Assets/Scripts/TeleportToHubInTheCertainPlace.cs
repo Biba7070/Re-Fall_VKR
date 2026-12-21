@@ -7,6 +7,8 @@ public class TeleportToHubInTheCertainPlace : MonoBehaviour
 {
     public Vector3 hubPlace;
     public string sceneName;
+    public bool Lvl1, Lvl2, Lvl3;
+    public static bool Lvl1Completed, Lvl2Completed, Lvl3Completed;
 
     public void Teleport()
     {
@@ -31,9 +33,22 @@ public class TeleportToHubInTheCertainPlace : MonoBehaviour
 
     void OnTriggerEnter(Collider collider)
     {
-        if (collider.gameObject.tag == "Player")
+        if (collider.gameObject.tag == "Player" && Lvl1 == true)
         {
             Teleport();
+            Lvl1Completed = true;
+        }
+
+        if (collider.gameObject.tag == "Player" && Lvl2 == true)
+        {
+            Teleport();
+            Lvl2Completed = true;
+        }
+
+        if (collider.gameObject.tag == "Player" && Lvl3 == true)
+        {
+            Teleport();
+            Lvl3Completed = true;
         }
     }
 

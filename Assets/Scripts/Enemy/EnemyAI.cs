@@ -86,10 +86,14 @@ public class EnemyAI : MonoBehaviour
 
     void OnTriggerEnter(Collider collider)
     {
-        if (collider.CompareTag("Player"))
+        if (collider.CompareTag("Player") && ActivateGrounpoundCollider.isGPColliderActive == false)
         {
-            PlayerInventory.howManyLives--;
             SceneManager.LoadScene(reloadSceneName);
+        }
+
+        if (collider.CompareTag("Player") && ActivateGrounpoundCollider.isGPColliderActive == true)
+        {
+            EnemyDown();
         }
     }
 

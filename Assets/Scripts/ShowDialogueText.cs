@@ -5,11 +5,12 @@ using UnityEngine;
 public class ShowDialogueText : MonoBehaviour
 {
 
-    public GameObject dialogueButton, dialogueText;
+    public GameObject dialogueButton, dialogueText, dialogueIcons;
     bool inTrigger;
     // Start is called before the first frame update
     void Start()
     {
+        dialogueIcons.SetActive(false);
         dialogueButton.SetActive(false);
         dialogueText.SetActive(false);
     }
@@ -29,6 +30,7 @@ public class ShowDialogueText : MonoBehaviour
         {
             dialogueButton.SetActive(true);
             inTrigger = true;
+            dialogueIcons.SetActive(true);
         }
     }
 
@@ -37,5 +39,6 @@ public class ShowDialogueText : MonoBehaviour
         dialogueButton.SetActive(false);
         inTrigger = false;
         dialogueText.SetActive(false);
+        dialogueIcons.SetActive(false);
     }
 }
