@@ -17,8 +17,11 @@ public class PlayerInventory : MonoBehaviour
     public UnityEvent<PlayerInventory> OnCapCollected;
     public UnityEvent<PlayerInventory> OnLiveCollected;
 
+    public GameObject gameOverScreen;
+
     public void Start()
     {
+        gameOverScreen.SetActive(false);
         if (PlayerPrefs.HasKey("Lives"))
         {
             livesNumber = PlayerPrefs.GetInt("Lives");
@@ -45,7 +48,9 @@ public class PlayerInventory : MonoBehaviour
 
        if (livesNumber < 0)
         {
-
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+            gameOverScreen.SetActive(true);
         }
     }
 
