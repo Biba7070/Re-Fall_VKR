@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class Hub : MonoBehaviour
 {
-    public GameObject cupsPathToLvl2And3, Lvl2, Lvl3;
+    public GameObject cupsPathToLvl2And3, Lvl2, Lvl3, cutscene;
 
     void Start()
     {
@@ -20,6 +20,12 @@ public class Hub : MonoBehaviour
             cupsPathToLvl2And3.SetActive(true);
             Lvl2.SetActive(true);
             Lvl3.SetActive(true);
+            cutscene.SetActive(false);
+        }
+
+        if (TeleportToHubInTheCertainPlace.Lvl2Completed == true || TeleportToHubInTheCertainPlace.Lvl3Completed == true)
+        {
+            cutscene.SetActive(false);
         }
     }
 

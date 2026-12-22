@@ -35,11 +35,6 @@ public class Grappling : MonoBehaviour
             grapplingCooldownTimer -= Time.deltaTime;
         }
     }
-    // Update is called once per frame
-    void FixedUpdate()
-    {
-
-    }
 
     void LateUpdate()
     {

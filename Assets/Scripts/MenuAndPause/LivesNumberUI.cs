@@ -9,6 +9,12 @@ public class LivesNumberUI : MonoBehaviour
     void Start()
     {
         livesText = GetComponent<TextMeshProUGUI>();
+        PlayerInventory plInv = FindObjectOfType<PlayerInventory>();
+
+        if (plInv != null)
+        {
+            UpdateLivesNumber(plInv);
+        }
     }
 
     // Update is called once per frame

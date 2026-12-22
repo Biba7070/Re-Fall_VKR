@@ -2,27 +2,51 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.SceneManagement;
 
 public class PlayerInventory : MonoBehaviour
 {
 
     public int capNumber { get; private set; } //Только этот скрипт может устанавливать и менять значение
     public int livesNumber { get; private set; }
-    public static int howManyLives;
+
     public static bool showTopUI;
+
+    public string reloadSceneName;
 
     public UnityEvent<PlayerInventory> OnCapCollected;
     public UnityEvent<PlayerInventory> OnLiveCollected;
 
     public void Start()
     {
-        livesNumber = 3;
-        capNumber = 0;
-        howManyLives = livesNumber;
+        if (PlayerPrefs.HasKey("Lives"))
+        {
+            livesNumber = PlayerPrefs.GetInt("Lives");
+        }
+        else
+        {
+            livesNumber = 3;
+        }
+        if (PlayerPrefs.HasKey("Caps"))
+        {
+            capNumber = PlayerPrefs.GetInt("Caps");
+        }
+        else
+        {
+            capNumber = 0;
+        }
     }
     void Update()
     {
-       // Debug.Log(howManyLives);
+       if (FallInThePit.isFallInPit == true || EnemyAI.hitPlayer == true)
+        {
+            LoseLive();
+        }
+
+       if (livesNumber < 0)
+        {
+
+        }
     }
 
     public void capCollected()
@@ -30,6 +54,8 @@ public class PlayerInventory : MonoBehaviour
         capNumber++;
         OnCapCollected.Invoke(this);
         showTopUI = true;
+        PlayerPrefs.SetInt("Caps", capNumber);
+        PlayerPrefs.Save();
     }
 
     public void liveCollected()
@@ -37,11 +63,24 @@ public class PlayerInventory : MonoBehaviour
         livesNumber++;
         OnLiveCollected.Invoke(this);
         showTopUI = true;
+        PlayerPrefs.SetInt("Lives", livesNumber);
+        PlayerPrefs.Save();
     }
 
     public void NewGame()
     {
         capNumber = 0;
         livesNumber = 3;
+        PlayerPrefs.DeleteKey("Caps");
+        PlayerPrefs.DeleteKey("Lives");
+        PlayerPrefs.Save();
+    }
+
+    public void LoseLive()
+    {
+        livesNumber--;
+        PlayerPrefs.SetInt("Lives", livesNumber);
+        PlayerPrefs.Save();
+        SceneManager.LoadScene(reloadSceneName);
     }
 }

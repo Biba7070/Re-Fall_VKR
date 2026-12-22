@@ -20,10 +20,13 @@ public class EnemyAI : MonoBehaviour
     public float sightRange, attackRange;
     public bool playerInSightRange, playerInAttackRange;
 
+    public static bool hitPlayer;
+
     public string reloadSceneName;
 
     void Start()
     {
+        hitPlayer = false;
         navMeshAgent = GetComponent<NavMeshAgent>();
     }
 
@@ -88,6 +91,7 @@ public class EnemyAI : MonoBehaviour
     {
         if (collider.CompareTag("Player") && ActivateGrounpoundCollider.isGPColliderActive == false)
         {
+            hitPlayer = true;
             SceneManager.LoadScene(reloadSceneName);
         }
 

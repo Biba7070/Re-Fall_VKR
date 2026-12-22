@@ -4494,6 +4494,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2b91c18cb31baf419a7a7ecb624fa12, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  reloadSceneName: Hub
   OnCapCollected:
     m_PersistentCalls:
       m_Calls: []
