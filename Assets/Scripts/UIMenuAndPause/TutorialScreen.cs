@@ -5,22 +5,16 @@ using UnityEngine;
 public class TutorialScreen : MonoBehaviour
 {
     public GameObject tutorialScreen;
-    public bool Lvl1, Lvl2, Lvl3;
+    public bool isShown;
     // Start is called before the first frame update
     void Start()
     {
-        tutorialScreen.SetActive(false);
+
     }
 
     void Update()
     {
-        if (Lvl1 == true)
-        {
-            tutorialScreen.SetActive(true);
-            Time.timeScale = 0;
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
-        }
+
     }
     public void CloseTutorialScreen()
     {
@@ -28,5 +22,17 @@ public class TutorialScreen : MonoBehaviour
         tutorialScreen.SetActive(false);
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+    }
+
+    void OnTriggerEnter(Collider collider)
+    {
+        if (isShown == false)
+        {
+            isShown = true;
+            tutorialScreen.SetActive(true);
+            Time.timeScale = 0;
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
     }
 }

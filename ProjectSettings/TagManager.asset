@@ -15,6 +15,7 @@ TagManager:
   - Wood
   - Rocks
   - Pit
+  - MovingPlatform
   layers:
   - Default
   - TransparentFX
