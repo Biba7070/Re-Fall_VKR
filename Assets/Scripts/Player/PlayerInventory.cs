@@ -51,6 +51,7 @@ public class PlayerInventory : MonoBehaviour
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
             gameOverScreen.SetActive(true);
+            Time.timeScale = 0;
         }
     }
 
