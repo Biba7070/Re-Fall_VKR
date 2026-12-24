@@ -1,23 +1,25 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement; //Для смены сцен
+using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
     public GameObject OptionsMenuCanvas, QuitMenuCanvas;
     AudioManager am;
     [SerializeField] PlayerInventory playerInvent;
+    public static bool newGame;
     void Awake()
     {
+        newGame = false;
+        Time.timeScale = 1;
         am = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
         playerInvent = GetComponent<PlayerInventory>();
+        am.PlayMusic();
     }
 
     public void Start()
     {
-        am.PlayMusic();
-        Time.timeScale = 1;
         ShowMainMenuCanvas(); //Все окна меню, кроме главного, деактивируются 
     }
 
@@ -44,6 +46,8 @@ public class MainMenu : MonoBehaviour
 
     public void ChangeScene(string sceneName)
     {
+        newGame = true;
+        Hub.needToShowCutscene = true;
         playerInvent.NewGame();
         SceneManager.LoadScene(sceneName);
     }

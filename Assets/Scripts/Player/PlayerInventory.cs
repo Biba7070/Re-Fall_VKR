@@ -11,6 +11,7 @@ public class PlayerInventory : MonoBehaviour
     public int livesNumber { get; private set; }
 
     public static bool showTopUI;
+    public static bool gameOver;
 
     public string reloadSceneName;
 
@@ -46,15 +47,23 @@ public class PlayerInventory : MonoBehaviour
        if (FallInThePit.isFallInPit == true || EnemyAI.hitPlayer == true)
         {
             LoseLive();
+            if (gameOver == true)
+            {
+
+            }
+            else
+            {
+                ReloadScene();
+            }
         }
 
        if (livesNumber < 0)
         {
+            gameOver = true;
             am.PauseMusic();
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
             gameOverScreen.SetActive(true);
-            Time.timeScale = 0;
             Hub.needToShowCutscene = true;
         }
     }
@@ -92,6 +101,10 @@ public class PlayerInventory : MonoBehaviour
         livesNumber--;
         PlayerPrefs.SetInt("Lives", livesNumber);
         PlayerPrefs.Save();
+    }
+
+    public void ReloadScene()
+    {
         SceneManager.LoadScene(reloadSceneName);
     }
 }

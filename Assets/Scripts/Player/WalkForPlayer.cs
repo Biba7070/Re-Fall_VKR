@@ -5,7 +5,7 @@ using UnityEngine;
 public class WalkForPlayer : MonoBehaviour
 {
     AudioManager am;
-
+    public Collider colliderToNotStick;
     private float movementSpeed;
     public float walkSpeed, runningSpeed;
     public Animator animator;
@@ -114,6 +114,7 @@ public class WalkForPlayer : MonoBehaviour
             center.y = centerCrouchYHeight;
             center.z = 0;
             characterCapsuleCollider.center = center;
+            colliderToNotStick.enabled = false;
 
         }
         if (Input.GetKeyUp(KeyCode.LeftControl))
@@ -173,6 +174,10 @@ public class WalkForPlayer : MonoBehaviour
             float targenAngle = Mathf.Atan2(moveDirection.x, moveDirection.z) * Mathf.Rad2Deg;
             float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targenAngle, ref smoothTurnVelocity, smoothTurnTime);
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
+            if (!(Input.GetKey(KeyCode.LeftControl)))
+            {
+                colliderToNotStick.enabled = true;
+            }
         }
         //_______________________________________________\\
 
@@ -183,17 +188,20 @@ public class WalkForPlayer : MonoBehaviour
             VelocityHash = Animator.StringToHash("MovementTree");
             velocity = 0f;
             animator.SetFloat(VelocityHash, velocity);
+            colliderToNotStick.enabled = false;
         }
         else if (moveDirection != Vector3.zero && Input.GetKey(KeyCode.LeftShift))
         {
             VelocityHash = Animator.StringToHash("MovementTree");
             velocity = 1f;
             animator.SetFloat(VelocityHash, velocity);
+            colliderToNotStick.enabled = true;
         }
 
         else if (moveDirection == Vector3.zero)
         {
             animator.SetBool("isWalking", false);
+            colliderToNotStick.enabled = false;
         }
         
     }
@@ -281,12 +289,14 @@ public class WalkForPlayer : MonoBehaviour
             velocity = 0f;
             animator.SetFloat(VelocityHash, velocity);
             movementSpeed = crouchSpeed;
+            colliderToNotStick.enabled = false;
 
             if (moveDirection.magnitude > 0f && Input.GetKey(KeyCode.LeftControl))
             {
                 VelocityHash = Animator.StringToHash("CrouchTree");
                 velocity = 1f;
                 animator.SetFloat(VelocityHash, velocity);
+                colliderToNotStick.enabled = false;
             }
         }
         else

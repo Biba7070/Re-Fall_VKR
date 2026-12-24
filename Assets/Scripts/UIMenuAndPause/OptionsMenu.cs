@@ -9,14 +9,24 @@ public class OptionsMenu : MonoBehaviour
 {
     public GameObject[] Tabs; //Кнопки для переключения раздела настроек
 
-
+    //______________Для сохранения показателей слайдеров музыки и звуков_______________//
     [SerializeField] private AudioMixer musicAndSFXMixer;
     [SerializeField] private Slider musicSlider;
     [SerializeField] private Slider SFXSlider;
-    // Start is called before the first frame update
+    //_____________________________//
+
+    //________________Для изменения размеров экрана__________________\\
+    public TMP_Dropdown resolutionDropdown;
+    Resolution[] allResolutions;
+    int selectedResolution;
+    List<Resolution> selectedResolutionList = new List<Resolution>();
+    public Toggle fullScreenToggle;
+    bool fullScreen;
+    //_____________________________//
+
     void Start()
     {
-        
+        fullScreen = true;
         if (PlayerPrefs.HasKey("MusicVolume") || PlayerPrefs.HasKey("SFXVolume"))
         {
             LoadVolume();
@@ -26,32 +36,47 @@ public class OptionsMenu : MonoBehaviour
             SetMusicVolume();
             SetSFXVolume();
         }
+
+
+        allResolutions = Screen.resolutions;
+        List<string> resolutionsStringList = new List<string>();
+        string newResolution;
+        foreach (Resolution resolution in allResolutions)
+        {
+            newResolution = resolution.width.ToString() + " x " + resolution.height.ToString();
+            if (!resolutionsStringList.Contains(newResolution))
+            {
+                resolutionsStringList.Add(newResolution);
+                selectedResolutionList.Add(resolution);
+            }
+        }
+        resolutionDropdown.AddOptions(resolutionsStringList);
     }
 
 
-    //_________________________________\\
-    public void SwitchTabs(int TabID) //Функция смены раздела настроек
+    //_____________Функция смены раздела настроек____________________\\
+    public void SwitchTabs(int TabID) 
     {
-        foreach (GameObject go in Tabs) //Для каждого неактивного раздела и кнопки раздела: если раздел неактивный, то кнопка раздела меняет текстуру на неактивную, а окно настроек скрывается
+        foreach (GameObject go in Tabs)
         {
-            go.SetActive(false); //Окно настроек раздела скрывается
+            go.SetActive(false); 
         }
 
-        Tabs[TabID].SetActive(true); //Раздел становится активным
+        Tabs[TabID].SetActive(true); 
     }
 
     //______________________________\\
 
-    public void SetFullScreen(bool isFullScreen)
+    public void ChangeScreenResolution()
     {
-        if (isFullScreen == true)
-        {
-            Screen.fullScreen = Screen.fullScreen;
-        }
-        else
-        {
-            Screen.fullScreen = !Screen.fullScreen;
-        }
+        selectedResolution = resolutionDropdown.value;
+        Screen.SetResolution(selectedResolutionList[selectedResolution].width, selectedResolutionList[selectedResolution].height, fullScreen);
+    }
+
+    public void SetFullScreen() //Игра на полный экран (и в окне)
+    {
+        fullScreen = fullScreenToggle.isOn;
+        Screen.SetResolution(selectedResolutionList[selectedResolution].width, selectedResolutionList[selectedResolution].height, fullScreen);
     }
     //_____________________________\\
 
