@@ -13,13 +13,10 @@ public class ShowLevelName : MonoBehaviour
 
     void OnTriggerEnter(Collider collider)
     {
-        if (PauseMenu.pauseOpenHideOtherStuff == false)
-        {
-            if (collider.gameObject.tag == "Player" && PauseMenu.pauseOpenHideOtherStuff == false)
+            if (collider.gameObject.tag == "Player")
             {
                 LvlText.SetActive(true);
             }
-        }
     }
 
     void OnTriggerExit(Collider collider)

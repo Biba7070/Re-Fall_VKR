@@ -7,14 +7,12 @@ using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
-    public GameObject pauseMenu, optionsMenu, quitToMainMenu, quitGameMenu, levels;
+    public GameObject pauseMenu, optionsMenu, quitToMainMenu, quitGameMenu;
     AudioManager am;
     [SerializeField] private Image UIscreenshot;
-    public static bool pauseOpenHideOtherStuff;
 
     void Start()
     {
-        pauseOpenHideOtherStuff = false;
         pauseMenu.SetActive(false);
         optionsMenu.SetActive(false);
         quitToMainMenu.SetActive(false);
@@ -49,7 +47,6 @@ public class PauseMenu : MonoBehaviour
         optionsMenu.SetActive(false);
         Time.timeScale = 1;
         Cursor.lockState = CursorLockMode.Locked;
-        pauseOpenHideOtherStuff = false;
         Cursor.visible = false;
     }
 
@@ -58,8 +55,9 @@ public class PauseMenu : MonoBehaviour
         quitGameMenu.SetActive(false);
         quitToMainMenu.SetActive(false);
         optionsMenu.SetActive(false);
-        levels.SetActive(false);
     }
+
+
 
     public void OpenOptionsMenu()
     {
@@ -76,10 +74,16 @@ public class PauseMenu : MonoBehaviour
         quitGameMenu.SetActive(true);
     }
 
+
+
     public void QuitToMainMenu()
     {
         Time.timeScale = 1;
         SceneManager.LoadScene(0);
+        if (PlayerInventory.gameOver == true)
+        {
+            PlayerInventory.gameOver = false;
+        }
     }
 
     public void CloseGame() 
@@ -109,7 +113,6 @@ public class PauseMenu : MonoBehaviour
     private IEnumerator ShowPauseUI()
     {
         yield return new WaitForEndOfFrame();
-        pauseOpenHideOtherStuff = true;
         pauseMenu.SetActive(true);
     }
 }

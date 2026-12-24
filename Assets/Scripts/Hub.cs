@@ -20,6 +20,12 @@ public class Hub : MonoBehaviour
 
     void Update()
     {
+        if (MainMenu.newGame == true)
+        {
+            cutscene.SetActive(true);
+            cupsPathToLvl2And3.SetActive(false);
+        }
+
         if (TeleportToHubInTheCertainPlace.Lvl1Completed == true)
         {
             cupsPathToLvl2And3.SetActive(true);

@@ -5395,7 +5395,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   musicSource: {fileID: 1172226089}
   SFXSource: {fileID: 505735437}
-  background: {fileID: 0}
+  background: {fileID: 8300000, guid: 3bae044c21d098443b378eb49cff944d, type: 3}
   button: {fileID: 8300000, guid: 8c91cd4658834384f9a0b8d371a4a06a, type: 3}
   jumpPlatform: {fileID: 0}
   arkanoidBrickBreaking: {fileID: 8300000, guid: 9d815ee9c03291b4b997b5bd02545f56, type: 3}
@@ -7952,7 +7952,7 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -10249,10 +10249,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Tabs: []
-  resolutionDropdown: {fileID: 1314906386}
   musicAndSFXMixer: {fileID: 24100000, guid: 13e1ff2f981590942a7bf5d9196ea7e3, type: 2}
   musicSlider: {fileID: 1022616077}
   SFXSlider: {fileID: 1142060467}
+  resolutionDropdown: {fileID: 1314906386}
+  fullScreenToggle: {fileID: 0}
 --- !u!114 &1695293198
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10959,14 +10960,14 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1899598523}
-  m_LocalRotation: {x: 0.21651706, y: -0, z: -0, w: 0.9762789}
-  m_LocalPosition: {x: 19, y: 316, z: -393}
+  m_LocalRotation: {x: 0.13610409, y: -0, z: -0, w: 0.9906945}
+  m_LocalPosition: {x: 24.9, y: 330.9, z: -526}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 46024805}
   m_RootOrder: 3
-  m_LocalEulerAnglesHint: {x: 25.009, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 15.645, y: 0, z: 0}
 --- !u!20 &1899598526
 Camera:
   m_ObjectHideFlags: 0
