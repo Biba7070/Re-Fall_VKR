@@ -40,7 +40,6 @@ public class CollectableSpriteAnimation : MonoBehaviour
         {
             capImage.sprite = capFrames[indexSprite];
 
-            // Увеличиваем индекс для следующего кадра
             indexSprite = (indexSprite + 1) % capFrames.Length; // Автоматический сброс при достижении конца
 
             yield return new WaitForSeconds(frameDelay);

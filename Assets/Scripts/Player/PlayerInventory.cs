@@ -18,9 +18,11 @@ public class PlayerInventory : MonoBehaviour
     public UnityEvent<PlayerInventory> OnLiveCollected;
 
     public GameObject gameOverScreen;
+    AudioManager am;
 
     public void Start()
     {
+        am = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
         gameOverScreen.SetActive(false);
         if (PlayerPrefs.HasKey("Lives"))
         {
@@ -48,10 +50,12 @@ public class PlayerInventory : MonoBehaviour
 
        if (livesNumber < 0)
         {
+            am.PauseMusic();
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
             gameOverScreen.SetActive(true);
             Time.timeScale = 0;
+            Hub.needToShowCutscene = true;
         }
     }
 
@@ -62,6 +66,7 @@ public class PlayerInventory : MonoBehaviour
         showTopUI = true;
         PlayerPrefs.SetInt("Caps", capNumber);
         PlayerPrefs.Save();
+        am.PlaySFX(am.CapCollected);
     }
 
     public void liveCollected()

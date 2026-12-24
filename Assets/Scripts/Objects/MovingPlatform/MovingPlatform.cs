@@ -8,6 +8,9 @@ public class MovingPlatform : MonoBehaviour
     int currentWaypointIndex = 0;
     public float speed = 1f;
 
+    bool detachPlayer;
+    Transform detachTransform;
+
 
     void LateUpdate()
     {
@@ -20,16 +23,5 @@ public class MovingPlatform : MonoBehaviour
             }
         }
         transform.position = Vector3.MoveTowards(transform.position, waypoints[currentWaypointIndex].transform.position, speed * Time.deltaTime);
-    }
-
-    void OnTriggerEnter(Collider other)
-    {
-        other.transform.SetParent(transform);
-
-    }
-
-    void OnTriggerExit(Collider other)
-    {
-        other.transform.SetParent(null);
     }
 }

@@ -16,6 +16,8 @@ public class MainMenu : MonoBehaviour
 
     public void Start()
     {
+        am.PlayMusic();
+        Time.timeScale = 1;
         ShowMainMenuCanvas(); //Все окна меню, кроме главного, деактивируются 
     }
 

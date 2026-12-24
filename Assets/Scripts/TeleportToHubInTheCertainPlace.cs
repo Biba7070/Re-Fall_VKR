@@ -7,8 +7,8 @@ public class TeleportToHubInTheCertainPlace : MonoBehaviour
 {
     public Vector3 hubPlace;
     public string sceneName;
-    public bool Lvl1, Lvl2, Lvl3;
-    public static bool Lvl1Completed, Lvl2Completed, Lvl3Completed;
+    public bool Lvl1, Lvl2, Lvl3, akranoid;
+    public static bool Lvl1Completed, Lvl2Completed, Lvl3Completed, exitFromArkanoid;
 
     public void Teleport()
     {
@@ -29,6 +29,12 @@ public class TeleportToHubInTheCertainPlace : MonoBehaviour
             }
             SceneManager.sceneLoaded -= OnSceneLoaded;
         }
+    }
+
+    public void FromArkanoidToHub()
+    {
+        Teleport();
+        exitFromArkanoid = true;
     }
 
     void OnTriggerEnter(Collider collider)

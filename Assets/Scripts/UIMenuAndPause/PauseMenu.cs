@@ -10,9 +10,11 @@ public class PauseMenu : MonoBehaviour
     public GameObject pauseMenu, optionsMenu, quitToMainMenu, quitGameMenu, levels;
     AudioManager am;
     [SerializeField] private Image UIscreenshot;
+    public static bool pauseOpenHideOtherStuff;
 
     void Start()
     {
+        pauseOpenHideOtherStuff = false;
         pauseMenu.SetActive(false);
         optionsMenu.SetActive(false);
         quitToMainMenu.SetActive(false);
@@ -28,6 +30,7 @@ public class PauseMenu : MonoBehaviour
             StartCoroutine(TakeScreenshot());
             StartCoroutine(ShowPauseUI());
             Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
             Time.timeScale = 0;
         }
         else if (Input.GetKeyDown(KeyCode.Escape) && pauseMenu.activeInHierarchy)
@@ -46,6 +49,8 @@ public class PauseMenu : MonoBehaviour
         optionsMenu.SetActive(false);
         Time.timeScale = 1;
         Cursor.lockState = CursorLockMode.Locked;
+        pauseOpenHideOtherStuff = false;
+        Cursor.visible = false;
     }
 
     public void CloseAllShowPauseMenu()
@@ -104,6 +109,7 @@ public class PauseMenu : MonoBehaviour
     private IEnumerator ShowPauseUI()
     {
         yield return new WaitForEndOfFrame();
+        pauseOpenHideOtherStuff = true;
         pauseMenu.SetActive(true);
     }
 }

@@ -683,7 +683,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1614376139}
         m_TargetAssemblyTypeName: TeleportToHubInTheCertainPlace, Assembly-CSharp
-        m_MethodName: Teleport
+        m_MethodName: FromArkanoidToHub
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -5401,6 +5401,7 @@ MonoBehaviour:
   arkanoidBrickBreaking: {fileID: 8300000, guid: 9d815ee9c03291b4b997b5bd02545f56, type: 3}
   arkanoidSpring: {fileID: 8300000, guid: 5baeb2b2bb457b048a97bc918c89f93d, type: 3}
   buttonPressedInLevel: {fileID: 0}
+  CapCollected: {fileID: 0}
   onGrass: {fileID: 0}
   onWood: {fileID: 0}
   onRocks: {fileID: 0}
@@ -8260,7 +8261,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1614376139}
         m_TargetAssemblyTypeName: TeleportToHubInTheCertainPlace, Assembly-CSharp
-        m_MethodName: Teleport
+        m_MethodName: FromArkanoidToHub
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -9942,6 +9943,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hubPlace: {x: 9.4, y: 8.97, z: -183.63}
   sceneName: Hub
+  Lvl1: 0
+  Lvl2: 0
+  Lvl3: 0
+  akranoid: 1
 --- !u!114 &1614376140
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10610,7 +10615,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1614376139}
         m_TargetAssemblyTypeName: TeleportToHubInTheCertainPlace, Assembly-CSharp
-        m_MethodName: Teleport
+        m_MethodName: FromArkanoidToHub
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
