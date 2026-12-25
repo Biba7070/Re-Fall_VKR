@@ -214,9 +214,7 @@ public class WalkForPlayer : MonoBehaviour
         moveDirection = orientation.forward * verticalInput + orientation.right * horizontalInput;
         if (OnSlope() && !exitingSlope)
         {
-            VelocityHash = Animator.StringToHash("MovementTree");
             rb.AddForce(GetSlopeMoveDirection() * movementSpeed * 20f, ForceMode.Force);
-            velocity = 0f;
             animator.SetBool("isWalking", true);
             if (rb.velocity.y > 0)
             {
@@ -232,7 +230,6 @@ public class WalkForPlayer : MonoBehaviour
             rb.AddForce(moveDirection.normalized * movementSpeed * 10f * airMulti, ForceMode.Force);
             rb.useGravity = !OnSlope();
         }
-        animator.SetFloat(VelocityHash, velocity);
     }
     private void Jump()
     {

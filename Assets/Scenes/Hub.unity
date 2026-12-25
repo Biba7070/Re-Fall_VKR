@@ -6127,7 +6127,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2.4870605, y: -13.8701935}
+  m_AnchoredPosition: {x: -2.4870605, y: -13.870178}
   m_SizeDelta: {x: -42.1387, y: -91.2656}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &275441934
@@ -13542,7 +13542,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2b91c18cb31baf419a7a7ecb624fa12, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  reloadSceneName: 
+  reloadSceneName: Hub
   OnCapCollected:
     m_PersistentCalls:
       m_Calls:
@@ -22720,9 +22720,9 @@ MeshCollider:
   m_GameObject: {fileID: 1113517673}
   m_Material: {fileID: 0}
   m_IsTrigger: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
-  m_Convex: 1
+  m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -4297815654665398300, guid: e02257bf13989e249b3b8eaa2e0f137f, type: 3}
 --- !u!1 &1114154652
@@ -36233,7 +36233,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2.4870605, y: -13.8701935}
+  m_AnchoredPosition: {x: -2.4870605, y: -13.870178}
   m_SizeDelta: {x: -42.1387, y: -91.2656}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1773018429
